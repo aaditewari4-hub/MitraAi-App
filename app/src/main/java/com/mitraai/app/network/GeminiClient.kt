@@ -1,4 +1,4 @@
-package com.mitraai.app.network
+ package com.mitraai.app.network
 
 import com.mitraai.app.model.AiMode
 import com.mitraai.app.model.ChatMessage
@@ -14,7 +14,13 @@ import java.net.URL
 
 object GeminiClient {
 
-    private val MODELS = listOf("gemini-2.5-flash-lite", "gemini-3.8-flash")
+    private val MODELS = listOf(
+        "gemini-2.0-flash-lite",
+        "gemini-4-hydrogen",
+        "gemini-2.5-flash-lite",
+        "gemini-2.5-pro",
+        "gemini-3.8-flash"
+    )
 
     suspend fun sendMessage(
         apiKey: String,
