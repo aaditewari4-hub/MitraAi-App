@@ -14,7 +14,7 @@ import java.net.URL
 
 object GeminiClient {
 
-    private const val MODEL_NAME = "gemini-2.5-flash"
+    private const val MODEL_NAME = "gemini-3.8-flash"
 
     suspend fun sendMessage(
         apiKey: String,
